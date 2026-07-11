@@ -1,0 +1,15 @@
+{
+  "name": "fan-fest-2026-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN recreation of the FanFest 2026 creator application website.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
